@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="132" viewBox="0 0 420 132" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">KEYONE Data</title><desc id="desc">Large-scale analytics with DuckDB and Parquet</desc>
+  <rect x="0.5" y="0.5" width="419" height="131" rx="9" fill="#201B15" stroke="#4B3F2D"/>
+  <path d="M25 25H44" stroke="#E7C58E" stroke-width="2"/>
+  <text x="54" y="29" fill="#E7C58E" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.5">04 / ANALYTICS ENGINEERING</text>
+  <text x="25" y="75" fill="#F8F3EA" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" letter-spacing="-1">KEYONE Data</text>
+  <text x="25" y="103" fill="#C2B69F" font-family="Arial, Helvetica, sans-serif" font-size="14">Millions of rows. One query layer.</text>
+  <g stroke="#E7C58E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="369" cy="48" rx="21" ry="8"/>
+    <path d="M348 48V83C348 94 390 94 390 83V48M348 65C348 76 390 76 390 65"/>
+  </g>
+</svg>

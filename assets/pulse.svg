@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="132" viewBox="0 0 420 132" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">PULSE</title><desc id="desc">AI revenue intelligence and sales operations</desc>
+  <rect x="0.5" y="0.5" width="419" height="131" rx="9" fill="#1B1723" stroke="#44364E"/>
+  <path d="M25 25H44" stroke="#C8ABF4" stroke-width="2"/>
+  <text x="54" y="29" fill="#C8ABF4" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.5">03 / REVENUE INTELLIGENCE</text>
+  <text x="25" y="75" fill="#F4F0FA" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" letter-spacing="-1">PULSE</text>
+  <text x="25" y="103" fill="#BBAFCB" font-family="Arial, Helvetica, sans-serif" font-size="14">From buying signals to deal context.</text>
+  <g stroke="#C8ABF4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M342 70H353L361 51L371 87L379 64H393"/>
+    <path d="M347 45V40H389V45M347 94V99H389V94" stroke="#635275"/>
+  </g>
+</svg>
